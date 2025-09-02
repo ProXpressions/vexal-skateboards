@@ -1,0 +1,42 @@
+[
+	{
+		"__TYPE__": "SharedSliceContent",
+		"variation": "default",
+		"primary": {
+			"heading": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "heading1",
+						"content": {
+							"text": "Familiar Skateboard",
+							"spans": []
+						},
+						"direction": "ltr"
+					}
+				]
+			},
+			"body": {
+				"__TYPE__": "StructuredTextContent",
+				"value": [
+					{
+						"type": "paragraph",
+						"content": {
+							"text": "Do minim excepteur aliquip ipsum ipsum ut aliqua est excepteur est eu duis eiusmod qui excepteur. Non do enim eu elit culpa proident minim quis amet excepteur esse tempor enim proident quis."
+						}
+					}
+				]
+			},
+			"button": {
+				"key": "85bfeb2b-6ecb-429c-a459-16daa4f9348f",
+				"__TYPE__": "LinkContent",
+				"value": {
+					"__TYPE__": "ExternalLink",
+					"url": "http://twitter.com",
+					"text": "indeed"
+				}
+			}
+		},
+		"items": []
+	}
+]
